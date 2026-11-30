@@ -84,15 +84,15 @@ document.onkeydown=e=>{
 <style>
 #abKnopf{position:fixed;top:14px;right:14px;z-index:9000;font:800 22px Figtree,sans-serif;background:#FF8A5B;color:#1d2b2a;border:0;border-radius:14px;padding:10px 20px;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.2)}
 #abSeite{position:fixed;inset:0;z-index:9001;background:#fffdf8;display:none;flex-direction:column;align-items:center;justify-content:center;font-family:Figtree,sans-serif;color:#1d2b2a}
-#abSeite h2{font-size:64px;margin:0 0 10px;color:#B85A12}
+#abSeite h2{font-size:56px;margin:0 0 10px;color:#B85A12}
 #abSeite .auf{font-size:30px;font-weight:700;margin-bottom:30px;color:#555}
-#abSeite ol{font-size:58px;line-height:1.55;font-weight:700;margin:0;padding-left:1.4em}
+#abSeite ol{font-size:36px;line-height:1.5;font-weight:700;margin:0;padding-left:1.6em;columns:2;column-gap:80px;max-width:1700px}
 #abSeite ol li::marker{color:#EE7B22}
 #abZu{position:absolute;top:20px;right:24px;font:800 26px Figtree,sans-serif;border:0;border-radius:14px;padding:12px 26px;background:#1d2b2a;color:#fff;cursor:pointer}
 </style>
 <button id="abKnopf">✍️ Abschreiben</button>
 <div id="abSeite"><button id="abZu">Schließen</button>
 <h2>Im Werkraum</h2><div class="auf">Schreibe ab. Schreibe schön.</div>
-<ol><li>Ich bin leise.</li><li>Ich flüstere mit meinem Partner.</li><li>Ich bleibe an meinem Platz.</li><li>Ich höre zu, wenn jemand spricht.</li><li>Ich arbeite ruhig an meiner Leuchte.</li><li>So können alle gut arbeiten.</li></ol></div>
+<ol><li>Ich bin im Werkraum.</li><li>Im Werkraum bin ich leise.</li><li>Ich spreche nur mit meinem Partner.</li><li>Ich flüstere.</li><li>Ich rufe nicht durch den Raum.</li><li>Ich bleibe an meinem Platz.</li><li>Ich laufe nicht herum.</li><li>Wenn ich Hilfe brauche, melde ich mich.</li><li>Ich warte, bis der Lehrer kommt.</li><li>Ich höre zu, wenn der Lehrer spricht.</li><li>Ich höre zu, wenn ein Kind spricht.</li><li>Ich arbeite ruhig an meiner Leuchte.</li><li>Ich prickle vorsichtig mit der Nadel.</li><li>Ich lege die Nadel nach der Arbeit weg.</li><li>Ich störe die anderen Kinder nicht.</li><li>Ich räume meinen Platz auf.</li><li>Wenn es leise ist, können alle gut arbeiten.</li><li>Wenn es leise ist, schläft der Drache.</li><li>Morgen bin ich wieder leise.</li><li>Ich schaffe das!</li></ol></div>
 <script>(()=>{const s=document.getElementById('abSeite');document.getElementById('abKnopf').onclick=()=>s.style.display='flex';document.getElementById('abZu').onclick=()=>s.style.display='none';addEventListener('keydown',e=>{if(e.key==='Escape')s.style.display='none';});})();</script>
 </body></html>
