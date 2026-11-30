@@ -5037,7 +5037,8 @@ function laden() { let s = {}; try { s = JSON.parse(localStorage.getItem(LS)) ||
 let S = laden();
 // 23.11.2026 Maxi: „Ich möchte, dass es auf GitHub alles bei 0 startet.“ Bei jedem Öffnen: Edelsteine, Minus, Drachenwelt, Striche,
 // Team-Spiel und Timer zurück auf 0. Einstellungen (Kurs, Kalibrierung, Ziel, Belohnung, Minuten je Edelstein) bleiben.
-const START_BEI_NULL = true;
+// 30.11.2026 Maxi: mit ?weiter (an der Seite oder am Tafelbild) bleibt der laufende Stand (Edelsteine, Welt, Striche) erhalten, z. B. beim Wechsel mitten in der Stunde.
+const START_BEI_NULL = !(() => { try { return /[?&]weiter\b/.test(location.search + (parent !== window ? parent.location.search : '')); } catch (e) { return false; } })();
 if (START_BEI_NULL) { Object.values(S.schatz || {}).forEach(x => { x.n = 0; x.faellig = false; x.welt = null; }); S.striche = {}; S.tspiel = {}; S.timer = null; }
 // 16.11.2026 (Maxi): Entwurf C. Einmalig: Drachenhöhle als Figur, Abschreiben schon bei −5, Modus folgt nicht mehr der Phase
 if (!S.v16) { S.v16 = true; S.figur = 'hoehle'; S.folge = false; Object.values(S.schatz || {}).forEach(x => { if (!x.grenze || x.grenze > 5) { x.grenze = 5; x.n = Math.max(x.n, -5); } }); }
